@@ -2,6 +2,9 @@
   "name": "phoenix-education",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "concurrently --names \"client,slicemachine\" -c \"bgBlue.bold,bgGreen.bold\" \"next dev\" \"yarn slicemachine\"",
     "build": "next build",

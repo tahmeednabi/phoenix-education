@@ -1,5 +1,9 @@
-import Lottie from "lottie-react";
+import dynamic from "next/dynamic";
 import React from "react";
+
+// lottie-web touches `document` on import when `navigator` exists, which it
+// does on the server from Node 21 onwards. Load it in the browser only.
+const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
 import CheckmarkJson from "@res/animations/checkmark.json";
 import LoaderJson from "@res/animations/loader.json";
 
